@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadRack 2.0</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 ReadRack</h1>
+    <input type="text" id="searchInput" placeholder="Search books..." />
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="Fiction">Fiction</option>
+      <option value="Self-Help">Self-Help</option>
+      <option value="Biography">Biography</option>
+    </select>
+    <button id="viewCartBtn">🛒 View Cart</button>
+  </header>
+
+  <main>
+    <section id="bookList"></section>
+  </main>
+
+  <div id="cartModal" class="hidden">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p>Total: ₹<span id="cartTotal">0</span></p>
+    <button id="checkoutBtn">Checkout</button>
+    <button id="closeCartBtn">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
